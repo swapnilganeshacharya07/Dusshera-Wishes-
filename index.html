@@ -1,0 +1,283 @@
+<script type="text/javascript">
+	atOptions = {
+		'key' : '6acbfb3fdd70c140231e6796e0cf7e0b',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/6acbfb3fdd70c140231e6796e0cf7e0b/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>दशहरा की हार्दिक शुभकामनाएं</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:'Open Sans',sans-serif;
+    background: linear-gradient(180deg, #8B0000 0%, #FF4500 50%, #FFD700 100%); /* गहरे लाल, नारंगी, सुनहरे रंग का ग्रेडिएंट */
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    position:relative;
+  }
+  .card{
+    background: rgba(25, 25, 112, 0.75); /* गहरा नीला, थोड़ा पारदर्शी */
+    border-radius:25px;
+    padding:30px;
+    max-width:550px;
+    width:90%;
+    text-align:center;
+    position:relative;
+    z-index:1;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+    border: 3px solid #FFD700; /* सुनहरी बॉर्डर */
+  }
+  .card img{
+    width:100%;
+    max-height:450px;
+    object-fit:contain;
+    border-radius:20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+    margin-bottom: 20px;
+  }
+  .title{
+    margin-top:0;
+    font-family:'Merriweather',serif;
+    font-size: clamp(28px,7vw,45px);
+    font-weight:700;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF4500); /* सुनहरे से नारंगी से लाल */
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    text-shadow:0 6px 20px rgba(0,0,0,0.5);
+    letter-spacing: 1px;
+    line-height: 1.2;
+  }
+  .sender{
+    margin-top:12px;
+    font-size: clamp(16px,3vw,24px);
+    font-weight:600;
+    background: linear-gradient(90deg, #87CEEB, #4682B4, #1E90FF); /* आसमानी नीला से गहरा नीला */
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    text-shadow:0 4px 15px rgba(0,0,0,0.45);
+    line-height: 1.4;
+  }
+  .controls{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:18px;
+    margin-top:25px;
+  }
+  #nameInput{
+    width:90%;
+    max-width:450px;
+    padding:14px 20px;
+    border-radius:15px;
+    border:2px solid #FFD700;
+    font-size:18px;
+    text-align:center;
+    background: rgba(255,255,255,0.15);
+    color:#fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    outline:none;
+    transition: all 0.3s ease;
+  }
+  #nameInput:focus{
+    border-color: #FFA500;
+    background: rgba(255,255,255,0.25);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  }
+  #nameInput::placeholder{color:rgba(255,255,255,0.85);}
+  .shareBtn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    padding:14px 25px;
+    border-radius:35px;
+    border:none;
+    font-weight:700;
+    font-size:17px;
+    cursor:pointer;
+    color:#fff;
+    background: linear-gradient(90deg, #28a745, #218838); /* व्हाट्सएप हरा */
+    box-shadow: 0 10px 25px rgba(40,167,69,0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .shareBtn:hover{
+    transform: scale(1.07);
+    box-shadow: 0 15px 35px rgba(40,167,69,0.5);
+  }
+  .shareBtn .whatsapp-icon { /* SVG आइकन के लिए नया क्लास */
+    width:25px;
+    height:25px;
+    fill: #fff; /* SVG आइकन का रंग सफेद करें */
+    flex-shrink: 0; /* सुनिश्चित करें कि आइकन सिकुड़े नहीं */
+  }
+  canvas#fireworks{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:5;
+  }
+</style>
+</head>
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<div class="card">
+  <img src="RAM.gif" alt="Ram GIF">
+  <div class="title">✨ दशहरा की हार्दिक शुभकामनाएं! ✨</div>
+  <div class="sender" id="senderMsg">आपको और आपके परिवार को दशहरा की शुभकामनाएं! बुराई पर अच्छाई की जीत हो!</div>
+
+  <div class="controls">
+    <input id="nameInput" type="text" placeholder="अपना नाम यहाँ लिखें">
+    <button class="shareBtn" id="shareBtn">
+      <!-- अद्यतनित और अधिक विश्वसनीय WhatsApp SVG आइकन -->
+      <svg class="whatsapp-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+        <path d="M12 2C6.477 2 2 6.477 2 12c0 2.127.684 4.118 1.89 5.696L2.519 22.481l4.973-1.371c1.578 1.205 3.568 1.889 5.696 1.889 5.523 0 10-4.477 10-10C22 6.477 17.523 2 12 2zm3.88 15.32c-.243.565-3.002 1.62-3.405 1.692-.403.072-.805.035-1.207-.072-.402-.107-1.123-.298-1.907-.815-1.271-.844-2.135-2.542-2.23-2.722-.095-.18-.745-.994-.745-1.818 0-.824.536-1.265.716-1.445.18-.18.423-.247.666-.247.243 0 .444 0 .624 0 .243 0 .486.073.629.316.143.243.19.701.054 1-.095.18-.163.337-.258.444-.095.107-.252.264-.347.421-.059.117-.096.164-.059.254.037.09.387.646.882 1.082.762.725 1.397.968 1.577 1.036.18.068.306.068.423-.004.117-.068 1.172-.573 1.373-.816.201-.243.264-.401.359-.508.095-.107.152-.165.278-.201.126-.037 1.181-.037 1.7-.279.517-.243.867-.434.984-.577.117-.143.117-.358-.115-1.071z" />
+      </svg>
+      दोस्तों और परिवार को भेजें
+    </button>
+  </div>
+</div>
+
+<script>
+// Fireworks animation front layer
+(function(){
+  const canvas = document.getElementById('fireworks');
+  const ctx = canvas.getContext('2d');
+  let W=canvas.width=innerWidth,H=canvas.height=innerHeight;
+  window.addEventListener('resize',()=>{W=canvas.width=innerWidth;H=canvas.height=innerHeight;});
+  
+  function random(min,max){return Math.random()*(max-min)+min;}
+
+  class Part {
+    constructor(x, y, color, speedMultiplier = 1) {
+      this.x = x;
+      this.y = y;
+      this.color = color;
+      this.vx = random(-2, 2) * speedMultiplier; 
+      this.vy = random(-4, -1) * speedMultiplier; 
+      this.size = random(1.5, 3);
+      this.alpha = 1;
+      this.decay = random(0.01, 0.03);
+    }
+    update() {
+      this.x += this.vx;
+      this.y += this.vy;
+      this.vy += 0.08;
+      this.alpha -= this.decay;
+    }
+    draw() {
+      ctx.globalAlpha = Math.max(this.alpha, 0);
+      ctx.fillStyle = this.color;
+      ctx.beginPath();
+      ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.globalAlpha = 1;
+    }
+  }
+
+  const particles = [];
+  const doubleShotParticles = [];
+
+  function spawnFirework(xPos = null) {
+    const x = xPos !== null ? xPos : random(80, W-80);
+    const y = random(80, H/2);
+    const colors = ['#FFD700','#FF6347','#7FFF00','#ADFF2F','#1E90FF','#BA55D3'];
+    const count = Math.floor(random(50, 80));
+    
+    // पहला शॉट
+    for(let i=0; i<count; i++) {
+      particles.push(new Part(x, y, colors[Math.floor(random(0,colors.length))]));
+    }
+
+    // डबल शॉट के लिए थोड़ी देर बाद बड़ा ब्लास्ट
+    setTimeout(() => {
+      const blastCount = Math.floor(random(70, 120));
+      const blastColors = ['#FFFF00','#FF00FF','#00FFFF','#FF8C00','#00FA9A','#FF69B4'];
+      for(let i=0; i<blastCount; i++) {
+        doubleShotParticles.push(new Part(x + random(-20, 20), y + random(-20, 20), blastColors[Math.floor(random(0,blastColors.length))], 1.2));
+      }
+    }, random(400, 900)); 
+  }
+
+  function anim() {
+    ctx.clearRect(0,0,W,H);
+    
+    if(Math.random()<0.015) spawnFirework(W * 0.2); 
+    if(Math.random()<0.015) spawnFirework(W * 0.8); 
+
+    for(let i=particles.length-1; i>=0; i--){
+      const p=particles[i];
+      p.update();
+      p.draw();
+      if(p.alpha<=0)particles.splice(i,1);
+    }
+    for(let i=doubleShotParticles.length-1; i>=0; i--){
+      const p=doubleShotParticles[i];
+      p.update();
+      p.draw();
+      if(p.alpha<=0)doubleShotParticles.splice(i,1);
+    }
+    requestAnimationFrame(anim);
+  }
+  anim();
+})();
+
+// Share functionality
+(function(){
+  const shareBtn=document.getElementById('shareBtn');
+  const nameInput=document.getElementById('nameInput');
+  const senderMsg=document.getElementById('senderMsg');
+
+  shareBtn.addEventListener('click', async ()=>{
+    const name=nameInput.value.trim();
+    const msg=`✨ दशहरा की हार्दिक शुभकामनाएं! ✨\n\n${name?name+' की ओर से, ':""}आपको और आपके परिवार को दशहरा की शुभकामनाएं! बुराई पर अच्छाई की जीत हो! 🎇`;
+    senderMsg.textContent=`${name?name+' की ओर से, ':""}आपको और आपके परिवार को दशहरा की शुभकामनाएं! बुराई पर अच्छाई की जीत हो!`;
+    
+    try{
+      if(navigator.share){
+        await navigator.share({title:"दशहरा की हार्दिक शुभकामनाएं", text:msg});
+      }else{
+        window.open("https://api.whatsapp.com/send?text="+encodeURIComponent(msg),"_blank");
+      }
+    }catch(e){
+      console.error("Share failed:", e);
+      window.open("https://api.whatsapp.com/send?text="+encodeURIComponent(msg),"_blank");
+    }
+  });
+
+  // URL param ?from=Name
+  const params=new URLSearchParams(window.location.search);
+  const from=params.get("from");
+  if(from){
+    const decodedFrom = decodeURIComponent(from);
+    senderMsg.textContent=`${decodedFrom} की ओर से, आपको और आपके परिवार को दशहरा की शुभकामनाएं! बुराई पर अच्छाई की जीत हो!`;
+    nameInput.value=decodedFrom;
+  }
+})();
+</script>
+
+</body>
+</html>
+<script type="text/javascript">
+	atOptions = {
+		'key' : '6acbfb3fdd70c140231e6796e0cf7e0b',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/6acbfb3fdd70c140231e6796e0cf7e0b/invoke.js"></script>
